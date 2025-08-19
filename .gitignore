@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+.notebooks/*-checkpoint.ipynb
+
+# PyCharm project files
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Credentials (if you ever create)
+*.json
+*.yaml
+*.yml
+*.env
